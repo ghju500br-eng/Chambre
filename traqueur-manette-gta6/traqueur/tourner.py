@@ -6,7 +6,7 @@
 from __future__ import annotations
 
 import json
-from datetime import datetime
+from datetime import datetime, timedelta
 
 from . import config as C
 from . import etat as E
@@ -59,18 +59,18 @@ def lancer() -> int:
                      f"(objectif < {R.euros(cfg.seuil_alerte)})")
         N.push(titre, R.resume_court(bilan, cfg), N.DISCRETE, ["mag"], clic=R.url_statut() or None)
 
-    # Bilan quotidien
-    aujourd_hui = maintenant.strftime("%Y-%m-%d")
-    if maintenant.hour >= cfg.heure_bilan_quotidien and etat.get("dernier_bilan_quotidien") != aujourd_hui:
-        histo_jour = [h for h in histo if h["date"].startswith(aujourd_hui)]
-        alertes_jour = etat.get("alertes_par_jour", {}).get(aujourd_hui, 0)
-        titre, texte = R.bilan_quotidien(bilan, cfg, histo_jour, alertes_jour, maintenant)
+    # Bilan quotidien (rattrapé au passage suivant si aucune vérification n'a eu lieu entre 20h et minuit)
+    jour = jour_bilan_a_envoyer(maintenant, etat.get("dernier_bilan_quotidien"), cfg.heure_bilan_quotidien)
+    if jour:
+        histo_jour = [h for h in histo if h["date"].startswith(jour)]
+        alertes_jour = etat.get("alertes_par_jour", {}).get(jour, 0)
+        titre, texte = R.bilan_quotidien(bilan, cfg, histo_jour, alertes_jour, maintenant, jour=jour)
         N.push(titre, texte, N.NORMALE, ["bar_chart"], clic=R.url_statut() or None)
         numero = _issue_bilans(etat)
         if numero:
             N.commenter_issue(numero, f"### {titre}\n\n" + texte.replace("\n", "  \n")
                               + (f"\n\n[📄 Page de statut complète]({R.url_statut()})" if R.url_statut() else ""))
-        etat["dernier_bilan_quotidien"] = aujourd_hui
+        etat["dernier_bilan_quotidien"] = jour
 
     # Mémoire
     etat["derniere_verif"] = maintenant.isoformat()
@@ -87,6 +87,19 @@ def lancer() -> int:
     E.sauver(etat)
     (C.RACINE / "STATUT.md").write_text(R.statut_md(bilan, cfg, maintenant, histo), encoding="utf-8")
     return 0
+
+
+def jour_bilan_a_envoyer(maintenant: datetime, dernier: str | None, heure_bilan: int) -> str | None:
+    """Jour (AAAA-MM-JJ) dont le récap reste à envoyer, ou None.
+
+    Après l'heure du récap : celui du jour. Avant : celui de la veille s'il a été raté (GitHub peut
+    ne lancer aucune vérification entre 20h et minuit)."""
+    aujourd_hui = maintenant.strftime("%Y-%m-%d")
+    hier = (maintenant - timedelta(days=1)).strftime("%Y-%m-%d")
+    cible = aujourd_hui if maintenant.hour >= heure_bilan else hier
+    if dernier is None:
+        return aujourd_hui if cible == aujourd_hui else None
+    return cible if dernier < cible else None
 
 
 def lancer_sony() -> int:

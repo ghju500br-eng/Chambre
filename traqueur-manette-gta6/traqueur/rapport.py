@@ -108,9 +108,16 @@ def _ligne_sources(bilan: Bilan) -> str:
 
 
 def bilan_quotidien(bilan: Bilan, cfg: Config, histo_jour: list[dict], alertes_jour: int,
-                    maintenant: datetime) -> tuple[str, str]:
-    titre = f"📊 Bilan du {maintenant.strftime('%d/%m')} — manette GTA VI"
-    lignes = [f"Vérifications aujourd'hui : {len({h['date'] for h in histo_jour})} (dernière à {heure(maintenant)})"]
+                    maintenant: datetime, jour: str | None = None) -> tuple[str, str]:
+    jour = jour or maintenant.strftime("%Y-%m-%d")
+    titre = f"📊 Bilan du {jour[8:10]}/{jour[5:7]} — manette GTA VI"
+    lignes = []
+    quand = "aujourd'hui" if jour == maintenant.strftime("%Y-%m-%d") else "ce jour-là"
+    if jour != maintenant.strftime("%Y-%m-%d"):
+        lignes.append(f"(récap envoyé en retard : GitHub n'a lancé aucune vérification entre "
+                      f"{cfg.heure_bilan_quotidien}h et minuit)")
+    lignes.append(f"Vérifications complètes ce jour-là : {len({h['date'] for h in histo_jour})} "
+                  f"(la plus récente : {date_longue(maintenant)})")
     for ed in cfg.editions:
         prix_jour = [(float(h["meilleur_dispo"]), h["site"]) for h in histo_jour
                      if h["edition"] == ed and h.get("meilleur_dispo")]
@@ -118,11 +125,11 @@ def bilan_quotidien(bilan: Bilan, cfg: Config, histo_jour: list[dict], alertes_j
         actuel = bilan.meilleure(ed)
         if prix_jour:
             p, s = min(prix_jour)
-            lignes.append(f"{nom} : meilleur prix vu aujourd'hui {euros(p)} ({s}) · maintenant : "
+            lignes.append(f"{nom} : meilleur prix vu {quand} {euros(p)} ({s}) · maintenant : "
                           f"{euros(actuel.total) + ' (' + actuel.site + ')' if actuel else 'rien de dispo'}")
         else:
             lignes.append(f"{nom} : rien de dispo chez les vendeurs fiables de la journée")
-    lignes.append(f"🚨 Alertes sous {euros(cfg.seuil_alerte)} aujourd'hui : {alertes_jour}")
+    lignes.append(f"🚨 Alertes sous {euros(cfg.seuil_alerte)} {quand} : {alertes_jour}")
     officiels = [o for o in bilan.offres if o.confiance in (M.OFFICIEL, M.ENSEIGNE) and o.edition in cfg.editions]
     if officiels:
         lignes.append("🏬 Officiel et enseignes en ce moment :")

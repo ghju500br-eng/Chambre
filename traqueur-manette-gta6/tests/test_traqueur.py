@@ -278,6 +278,18 @@ def bilan_avec(*offres, statut="ok"):
     return trier([s], cfg_test())
 
 
+class TestBilanQuotidien(unittest.TestCase):
+    def test_jour_a_envoyer(self):
+        j = tourner.jour_bilan_a_envoyer
+        soir = datetime(2026, 11, 29, 21, 0, tzinfo=PARIS)
+        matin = datetime(2026, 11, 30, 2, 18, tzinfo=PARIS)
+        self.assertEqual(j(soir, "2026-11-28", 20), "2026-11-29")      # normal : le soir même
+        self.assertIsNone(j(soir, "2026-11-29", 20))                  # déjà envoyé
+        self.assertEqual(j(matin, "2026-11-28", 20), "2026-11-29")     # raté hier soir → rattrapé
+        self.assertIsNone(j(matin, "2026-11-29", 20))                 # hier déjà fait, trop tôt pour aujourd'hui
+        self.assertIsNone(j(matin, None, 20))                         # tout premier lancement le matin
+
+
 class TestCadences(unittest.TestCase):
     def test_passage_rapide_sony_seulement(self):
         c = charger()
