@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>Route 45</title>
+<meta name="theme-color" content="#0d1b2a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Route 45">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="lib/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="map"></div>
+
+<!-- Barre de recherche -->
+<header id="top">
+  <div class="bar">
+    <span class="badge" id="badge" title="Vitesse max">45</span>
+    <div class="fields">
+      <button id="depBtn" class="dep" type="button">Départ : <b id="depLabel">ma position</b></button>
+      <input id="q" type="search" placeholder="Où on va ?" autocomplete="off" autocorrect="off" enterkeyhint="search">
+    </div>
+    <button id="gear" class="icon" type="button" aria-label="Réglages">
+      <svg viewBox="0 0 24 24"><path d="M12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm7.4-2.5a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1l-.4-2.7h-4l-.4 2.7c-.6.3-1.2.6-1.7 1l-2.5-1-2 3.5L4.6 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1l.4 2.7h4l.4-2.7c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5-2.1-1.6Z"/></svg>
+    </button>
+  </div>
+  <ul id="results" hidden></ul>
+</header>
+
+<!-- Boutons flottants -->
+<button id="locate" class="fab" type="button" aria-label="Me localiser">
+  <svg viewBox="0 0 24 24"><path d="M12 2 4.5 20.3l.7.7L12 18l6.8 3 .7-.7Z"/></svg>
+</button>
+<button id="recenter" class="pill" type="button" hidden>Recentrer</button>
+
+<!-- Fiche itinéraire -->
+<section id="sheet" hidden>
+  <div class="grip"></div>
+  <div class="sumrow">
+    <div>
+      <div class="big" id="sumTime">–</div>
+      <div class="sub" id="sumMeta">–</div>
+    </div>
+    <button id="closeSheet" class="icon ghost" type="button" aria-label="Fermer">
+      <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg>
+    </button>
+  </div>
+  <div id="dest" class="dest"></div>
+  <div id="compare" class="compare" hidden></div>
+  <div id="alts" class="alts"></div>
+  <div class="actions">
+    <button id="go" class="primary" type="button">C'est parti</button>
+    <button id="stepsBtn" class="secondary" type="button">Étapes</button>
+  </div>
+  <ol id="steps" hidden></ol>
+</section>
+
+<!-- Navigation -->
+<section id="navTop" hidden>
+  <div class="turn"><svg id="turnIcon" viewBox="0 0 48 48"></svg></div>
+  <div class="turntxt">
+    <div class="tdist" id="tDist">–</div>
+    <div class="tinstr" id="tInstr">–</div>
+    <div class="tthen" id="tThen"></div>
+  </div>
+</section>
+<section id="navBottom" hidden>
+  <div class="speed" id="speed"><b id="spdVal">0</b><span>km/h</span></div>
+  <div class="eta">
+    <div class="big" id="etaTime">–</div>
+    <div class="sub" id="etaMeta">–</div>
+  </div>
+  <button id="stop" class="danger" type="button">Arrêter</button>
+</section>
+
+<!-- Réglages -->
+<div id="settings" class="modal" hidden>
+  <div class="card">
+    <div class="sumrow">
+      <h2>Réglages</h2>
+      <button id="closeSettings" class="icon ghost" type="button" aria-label="Fermer">
+        <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg>
+      </button>
+    </div>
+
+    <label class="row">
+      <span>Vitesse max de ta voiture <b id="vmaxVal">45 km/h</b></span>
+      <input id="vmax" type="range" min="25" max="60" step="1">
+      <small>Une voiture sans permis est bridée à 45 km/h. Mets ta vraie vitesse de croisière.</small>
+    </label>
+
+    <label class="row">
+      <span>Correction des temps <b id="corrVal">0 %</b></span>
+      <input id="corr" type="range" min="-20" max="50" step="1">
+      <small>Si tu arrives toujours plus tard que prévu (côtes, démarrages lents…), monte ce réglage. Route 45 te propose une valeur après chaque trajet.</small>
+    </label>
+
+    <div class="row">
+      <span>Grands axes (nationales, départementales rapides)</span>
+      <div class="seg" id="primarySeg">
+        <button type="button" data-v="0.1">Éviter</button>
+        <button type="button" data-v="0.5">Normal</button>
+        <button type="button" data-v="0.9">Préférer</button>
+      </div>
+      <small>Sur les routes à 80 km/h, tu te fais doubler sans arrêt. « Éviter » prend plus de petites routes.</small>
+    </div>
+
+    <label class="row check">
+      <input id="voice" type="checkbox">
+      <span>Instructions vocales</span>
+    </label>
+
+    <div class="row">
+      <span>Adresses favorites</span>
+      <div class="fav"><b>Maison</b><span id="homeLbl">non définie</span><button type="button" data-fav="home" class="secondary sm">Changer</button></div>
+      <div class="fav"><b>Travail</b><span id="workLbl">non défini</span><button type="button" data-fav="work" class="secondary sm">Changer</button></div>
+    </div>
+
+    <p class="note">Itinéraires calculés en mode « cyclomoteur » : pas d'autoroute, vitesse plafonnée. Vérifie quand même la signalisation (voies express interdites aux voitures sans permis). Données © OpenStreetMap, calcul Valhalla (FOSSGIS), recherche Photon et Géoplateforme.</p>
+  </div>
+</div>
+
+<!-- Fin de trajet -->
+<div id="arrived" class="modal" hidden>
+  <div class="card">
+    <h2>T’es arrivé !</h2>
+    <p id="arrTxt"></p>
+    <div class="actions">
+      <button id="applyCorr" class="primary" type="button" hidden>Ajuster mes estimations</button>
+      <button id="closeArrived" class="secondary" type="button">OK</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" hidden></div>
+
+<script src="lib/maplibre-gl.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
