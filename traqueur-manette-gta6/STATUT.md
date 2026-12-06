@@ -1,6 +1,6 @@
 # 🎮 Traqueur — manette DualSense édition limitée GTA VI
 
-> Dernière vérification : **dimanche 06/12 à 14h23** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
+> Dernière vérification : **dimanche 06/12 à 22h29** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
 > Objectif : **moins de 100,00 € port compris**, uniquement chez des vendeurs fiables.  
 > Prix officiel Sony : 84,99 €.
 
@@ -14,10 +14,12 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 |---:|---|---|---|---|---|
 | **263,49 €** | ⚪ Blanche | idealo → Fnac.com (Marketplace) | Fnac.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **269,49 €** | ⚪ Blanche | idealo → Darty.com (Marketplace) | Darty.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
+| **279,49 €** | ⚫ Noire | idealo → Darty.com (Marketplace) | Darty.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214080032/sony-dualsense-wireless-controller-grand-theft-auto-vi-black-limited-edition.html) |
+| **284,12 €** | ⚪ Blanche | idealo → Carrefour.fr (Marketplace) | Carrefour.fr (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **285,00 €** | ❔ Édition à confirmer | Auchan | Multishop | En stock · port inconnu | [voir](https://www.auchan.fr/sony-manette-sans-fil-dualsense-edition-limitee-grand-theft-auto-vi/pr-C1894272) |
 | **285,80 €** | ⚪ Blanche | E.Leclerc | Stock e-commerce | En stock · port inconnu | [voir](https://www.e.leclerc/fp/manette-sans-fil-dualsense-edition-limitee-grand-theft-auto-vi-white-ps5-0711719072836) |
-| **299,99 €** | ⚪ Blanche | idealo → Carrefour.fr (Marketplace) | Carrefour.fr (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **302,97 €** | ⚪ Blanche | Boulanger | Boulanger | En stock · port inconnu | [voir](https://www.boulanger.com/ref/1247622) |
+| **356,11 €** | ⚪ Blanche | idealo → Cdiscount.com (Marketplace) | Cdiscount.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 
 ## 🏬 Sony et enseignes (même en rupture)
 
@@ -38,11 +40,11 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | PlayStation (officiel) (noire) | ✅ | 1 |  |
 | PlayStation Store (blanche) | ✅ | 1 |  |
 | PlayStation Store (noire) | ✅ | 1 |  |
-| idealo (blanche) | ✅ | 3 | 4 offre(s), 3 chez des enseignes fiables · écartées (marchand non vérifié) : kaufland.fr |
-| idealo (noire) | ✅ | 0 | 1 offre(s), 0 chez des enseignes fiables · écartées (marchand non vérifié) : kaufland.fr |
+| idealo (blanche) | ✅ | 4 | 5 offre(s), 4 chez des enseignes fiables · écartées (marchand non vérifié) : kaufland.fr |
+| idealo (noire) | ✅ | 1 | 2 offre(s), 1 chez des enseignes fiables · écartées (marchand non vérifié) : kaufland.fr |
 | TopAchat (blanche) | ✅ | 1 |  |
 | E.Leclerc (blanche) | ✅ | 2 |  |
-| Micromania (recherche) | 🧱 bloqué | 0 | bloqué par Imperva |
+| Micromania (recherche) | ✅ | 0 | pas référencée pour l'instant |
 | E.Leclerc (recherche) | ✅ | 2 | 1 fiche(s) trouvée(s) |
 | Boulanger (recherche) | ✅ | 1 | 1 fiche(s) trouvée(s) |
 | Auchan (recherche) | ✅ | 1 | 1 fiche(s) trouvée(s) |
@@ -53,7 +55,7 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 
 | Jour | ⚪ Blanche | ⚫ Noire |
 |---|---:|---:|
-| 06/12 | 263,49 € | — |
+| 06/12 | 263,49 € | 279,49 € |
 | 05/12 | 263,49 € | 269,49 € |
 | 04/12 | 228,99 € | 269,49 € |
 | 03/12 | 228,99 € | — |
@@ -68,4 +70,4 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | 24/11 | 221,69 € | — |
 | 23/11 | 219,99 € | — |
 
-_Vérification faite en 25 s. Réglages : `config.toml`._
+_Vérification faite en 13 s. Réglages : `config.toml`._
