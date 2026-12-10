@@ -1,7 +1,8 @@
 {
  "alertes_par_jour": {
   "2026-12-07": 1,
-  "2026-12-08": 1
+  "2026-12-08": 1,
+  "2026-12-10": 1
  },
  "dernier_bilan_quotidien": "2026-12-09",
  "derniere_verif": "2026-12-10T04:41:23.873849+01:00",
@@ -10,16 +11,15 @@
  "premier_lancement": "2026-11-20T06:39:09.303073+01:00",
  "signalees": {
   "PlayStation (officiel)|blanche|Sony|https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-white-limited-edition": {
-   "absent_depuis": "2026-12-09T01:58:15.847526+01:00",
-   "issue": null,
-   "notifie_le": "2026-12-08T21:56:52.597094+01:00",
+   "issue": 4,
+   "notifie_le": "2026-12-10T09:32:45.174196+01:00",
    "site": "PlayStation (officiel)",
    "source": "PlayStation (officiel) (blanche)",
    "titre": "Manette DualSense GTA VI Blanche (officielle)",
    "total": 84.99,
    "type": "alerte",
    "url": "https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-white-limited-edition/",
-   "vu_le": "2026-12-08T21:56:52.597094+01:00"
+   "vu_le": "2026-12-10T09:32:45.174196+01:00"
   }
  },
  "sources": {
