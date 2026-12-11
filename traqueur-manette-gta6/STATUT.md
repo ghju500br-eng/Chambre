@@ -1,6 +1,6 @@
 # 🎮 Traqueur — manette DualSense édition limitée GTA VI
 
-> Dernière vérification : **jeudi 10/12 à 19h55** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
+> Dernière vérification : **vendredi 11/12 à 10h42** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
 > Objectif : **moins de 100,00 € port compris**, uniquement chez des vendeurs fiables.  
 > Prix officiel Sony : 84,99 €.
 
@@ -19,8 +19,7 @@
 | **284,89 €** | ⚪ Blanche | idealo → Fnac.com (Marketplace) | Fnac.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **284,94 €** | ⚪ Blanche | idealo → Darty.com (Marketplace) | Darty.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **299,99 €** | ⚪ Blanche | idealo → Carrefour.fr (Marketplace) | Carrefour.fr (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
-| **349,99 €** | ❔ Édition à confirmer | Auchan | MASS DISTRIB | En stock · port inconnu | [voir](https://www.auchan.fr/sony-manette-sans-fil-dualsense-edition-limitee-grand-theft-auto-vi/pr-C1894272) |
-| **400,00 €** | ⚪ Blanche | idealo → Cdiscount.com (Marketplace) | Cdiscount.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
+| **399,99 €** | ⚪ Blanche | idealo → Cdiscount.com (Marketplace) | Cdiscount.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 
 ## 🏬 Sony et enseignes (même en rupture)
 
@@ -41,13 +40,13 @@
 | PlayStation Store (blanche) | ✅ | 1 |  |
 | PlayStation Store (noire) | ✅ | 1 |  |
 | idealo (blanche) | ✅ | 4 | 5 offre(s), 4 chez des enseignes fiables · écartées (marchand non vérifié) : kaufland.fr |
-| idealo (noire) | ✅ | 1 | 2 offre(s), 1 chez des enseignes fiables · écartées (marchand non vérifié) : kaufland.fr |
+| idealo (noire) | ✅ | 1 | 3 offre(s), 1 chez des enseignes fiables · écartées (marchand non vérifié) : galaxus.fr, kaufland.fr |
 | TopAchat (blanche) | ✅ | 1 |  |
 | E.Leclerc (blanche) | ✅ | 2 |  |
 | Micromania (recherche) | 🧱 bloqué | 0 | bloqué par Imperva |
 | E.Leclerc (recherche) | ✅ | 2 | 1 fiche(s) trouvée(s) |
 | Boulanger (recherche) | ⚠️ erreur | 0 | HTTP 400 |
-| Auchan (recherche) | ✅ | 1 | 1 fiche(s) trouvée(s) |
+| Auchan (recherche) | 🧱 bloqué | 0 | bloqué (HTTP 403) |
 | LDLC (recherche) | ✅ | 0 | pas référencée pour l'instant |
 | Dealabs | ✅ | 0 |  |
 
@@ -55,6 +54,7 @@
 
 | Jour | ⚪ Blanche | ⚫ Noire |
 |---|---:|---:|
+| 11/12 | 84,99 € | 279,73 € |
 | 10/12 | 84,99 € | 279,73 € |
 | 09/12 | 273,84 € | 279,72 € |
 | 08/12 | 269,49 € | 279,49 € |
@@ -68,6 +68,5 @@
 | 30/11 | 234,99 € | — |
 | 29/11 | 259,00 € | — |
 | 28/11 | 224,99 € | — |
-| 27/11 | 224,99 € | — |
 
-_Vérification faite en 13 s. Réglages : `config.toml`._
+_Vérification faite en 9 s. Réglages : `config.toml`._
