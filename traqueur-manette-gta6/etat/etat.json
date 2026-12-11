@@ -12,7 +12,8 @@
  "premier_lancement": "2026-11-20T06:39:09.303073+01:00",
  "signalees": {
   "PlayStation (officiel)|blanche|Sony|https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-white-limited-edition": {
-   "issue": 5,
+   "absent_depuis": "2026-12-11T19:00:03.880602+01:00",
+   "issue": null,
    "notifie_le": "2026-12-11T10:42:48.990944+01:00",
    "site": "PlayStation (officiel)",
    "source": "PlayStation (officiel) (blanche)",
