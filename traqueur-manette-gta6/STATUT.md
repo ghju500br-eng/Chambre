@@ -1,6 +1,6 @@
 # 🎮 Traqueur — manette DualSense édition limitée GTA VI
 
-> Dernière vérification : **samedi 12/12 à 03h51** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
+> Dernière vérification : **samedi 12/12 à 19h01** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
 > Objectif : **moins de 100,00 € port compris**, uniquement chez des vendeurs fiables.  
 > Prix officiel Sony : 84,99 €.
 
@@ -17,6 +17,7 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | **284,94 €** | ⚪ Blanche | idealo → Darty.com (Marketplace) | Darty.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **299,99 €** | ⚪ Blanche | idealo → Carrefour.fr (Marketplace) | Carrefour.fr (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **349,99 €** | ❔ Édition à confirmer | Auchan | MASS DISTRIB | En stock · port inconnu | [voir](https://www.auchan.fr/sony-manette-sans-fil-dualsense-edition-limitee-grand-theft-auto-vi/pr-C1894272) |
+| **399,99 €** | ⚪ Blanche | idealo → Cdiscount.com (Marketplace) | Cdiscount.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 
 ## 🏬 Sony et enseignes (même en rupture)
 
@@ -36,7 +37,7 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | PlayStation (officiel) (noire) | ✅ | 1 |  |
 | PlayStation Store (blanche) | ✅ | 1 |  |
 | PlayStation Store (noire) | ✅ | 1 |  |
-| idealo (blanche) | ✅ | 3 | 4 offre(s), 3 chez des enseignes fiables · écartées (marchand non vérifié) : kaufland.fr |
+| idealo (blanche) | ✅ | 4 | 5 offre(s), 4 chez des enseignes fiables · écartées (marchand non vérifié) : kaufland.fr |
 | idealo (noire) | ✅ | 1 | 3 offre(s), 1 chez des enseignes fiables · écartées (marchand non vérifié) : galaxus.fr, kaufland.fr |
 | TopAchat (blanche) | ✅ | 1 |  |
 | E.Leclerc (blanche) | ✅ | 2 |  |
@@ -66,4 +67,4 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | 30/11 | 234,99 € | — |
 | 29/11 | 259,00 € | — |
 
-_Vérification faite en 16 s. Réglages : `config.toml`._
+_Vérification faite en 12 s. Réglages : `config.toml`._
