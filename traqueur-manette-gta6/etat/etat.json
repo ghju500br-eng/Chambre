@@ -6,14 +6,15 @@
   "2026-12-11": 1,
   "2026-12-13": 1
  },
- "dernier_bilan_quotidien": "2026-12-12",
- "derniere_verif": "2026-12-13T08:31:45.631180+01:00",
+ "dernier_bilan_quotidien": "2026-12-13",
+ "derniere_verif": "2026-12-14T00:07:57.260949+01:00",
  "issue_bilans": 1,
- "nb_verifs": 141,
+ "nb_verifs": 142,
  "premier_lancement": "2026-11-20T06:39:09.303073+01:00",
  "signalees": {
   "PlayStation (officiel)|blanche|Sony|https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-white-limited-edition": {
-   "issue": 6,
+   "absent_depuis": "2026-12-14T00:07:57.260949+01:00",
+   "issue": null,
    "notifie_le": "2026-12-13T08:31:45.631180+01:00",
    "site": "PlayStation (officiel)",
    "source": "PlayStation (officiel) (blanche)",
@@ -26,7 +27,7 @@
  },
  "sources": {
   "Auchan (recherche)": {
-   "dernier_ok": "2026-12-13T08:31:45.631180+01:00",
+   "dernier_ok": "2026-12-14T00:07:57.260949+01:00",
    "statut": "ok"
   },
   "Boulanger (recherche)": {
@@ -34,51 +35,51 @@
    "statut": "erreur"
   },
   "Dealabs": {
-   "dernier_ok": "2026-12-13T08:31:45.631180+01:00",
+   "dernier_ok": "2026-12-14T00:07:57.260949+01:00",
    "statut": "ok"
   },
   "E.Leclerc (blanche)": {
-   "dernier_ok": "2026-12-13T08:31:45.631180+01:00",
+   "dernier_ok": "2026-12-14T00:07:57.260949+01:00",
    "statut": "ok"
   },
   "E.Leclerc (recherche)": {
-   "dernier_ok": "2026-12-13T08:31:45.631180+01:00",
+   "dernier_ok": "2026-12-14T00:07:57.260949+01:00",
    "statut": "ok"
   },
   "LDLC (recherche)": {
-   "dernier_ok": "2026-12-13T08:31:45.631180+01:00",
+   "dernier_ok": "2026-12-14T00:07:57.260949+01:00",
    "statut": "ok"
   },
   "Micromania (recherche)": {
-   "dernier_ok": "2026-12-13T08:31:45.631180+01:00",
+   "dernier_ok": "2026-12-14T00:07:57.260949+01:00",
    "statut": "ok"
   },
   "PlayStation (officiel) (blanche)": {
-   "dernier_ok": "2026-12-13T08:31:45.631180+01:00",
+   "dernier_ok": "2026-12-14T00:07:57.260949+01:00",
    "statut": "ok"
   },
   "PlayStation (officiel) (noire)": {
-   "dernier_ok": "2026-12-13T08:31:45.631180+01:00",
+   "dernier_ok": "2026-12-14T00:07:57.260949+01:00",
    "statut": "ok"
   },
   "PlayStation Store (blanche)": {
-   "dernier_ok": "2026-12-13T08:31:45.631180+01:00",
+   "dernier_ok": "2026-12-14T00:07:57.260949+01:00",
    "statut": "ok"
   },
   "PlayStation Store (noire)": {
-   "dernier_ok": "2026-12-13T08:31:45.631180+01:00",
+   "dernier_ok": "2026-12-14T00:07:57.260949+01:00",
    "statut": "ok"
   },
   "TopAchat (blanche)": {
-   "dernier_ok": "2026-12-13T08:31:45.631180+01:00",
+   "dernier_ok": "2026-12-14T00:07:57.260949+01:00",
    "statut": "ok"
   },
   "idealo (blanche)": {
-   "dernier_ok": "2026-12-13T08:31:45.631180+01:00",
+   "dernier_ok": "2026-12-14T00:07:57.260949+01:00",
    "statut": "ok"
   },
   "idealo (noire)": {
-   "dernier_ok": "2026-12-13T08:31:45.631180+01:00",
+   "dernier_ok": "2026-12-14T00:07:57.260949+01:00",
    "statut": "ok"
   }
  }
