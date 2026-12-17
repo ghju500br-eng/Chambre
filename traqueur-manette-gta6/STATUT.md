@@ -1,18 +1,21 @@
 # 🎮 Traqueur — manette DualSense édition limitée GTA VI
 
-> Dernière vérification : **jeudi 17/12 à 03h48** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
+> Dernière vérification : **jeudi 17/12 à 10h42** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
 > Objectif : **moins de 100,00 € port compris**, uniquement chez des vendeurs fiables.  
 > Prix officiel Sony : 84,99 €.
 
 ## 🚨 Offres sous 100,00 € disponibles maintenant
 
-_Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
+| Total | Édition | Site | Vendeur | Stock | Lien |
+|---:|---|---|---|---|---|
+| **84,99 €** | ⚪ Blanche | PlayStation (officiel) | Sony | File d'attente active (vente en cours !) · port offert | [voir](https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-white-limited-edition/) |
 
 ## 🏆 Meilleurs compromis disponibles (tous prix, vendeurs vérifiés)
 
 | Total | Édition | Site | Vendeur | Stock | Lien |
 |---:|---|---|---|---|---|
-| **224,00 €** | ⚪ Blanche | idealo → amazon-marketplace.fr | amazon-marketplace.fr | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
+| **84,99 €** | ⚪ Blanche | PlayStation (officiel) | Sony | File d'attente active (vente en cours !) · port offert | [voir](https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-white-limited-edition/) |
+| **227,00 €** | ⚪ Blanche | idealo → amazon-marketplace.fr | amazon-marketplace.fr | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **279,73 €** | ⚫ Noire | idealo → Darty.com (Marketplace) | Darty.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214080032/sony-dualsense-wireless-controller-grand-theft-auto-vi-black-limited-edition.html) |
 | **284,94 €** | ⚪ Blanche | idealo → Fnac.com (Marketplace) | Fnac.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **284,94 €** | ⚪ Blanche | idealo → Darty.com (Marketplace) | Darty.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
@@ -25,7 +28,7 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 
 | Site | Édition | Prix | Stock | Lien |
 |---|---|---:|---|---|
-| PlayStation (officiel) | ⚪ Blanche | 84,99 € | ❌ Non disponible à l'achat | [voir](https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-white-limited-edition/) |
+| PlayStation (officiel) | ⚪ Blanche | 84,99 € | ✅ File d'attente active (vente en cours !) | [voir](https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-white-limited-edition/) |
 | PlayStation (officiel) | ⚫ Noire | 84,99 € | ❌ Non disponible à l'achat | [voir](https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-black-limited-edition/) |
 | PlayStation Store | ⚪ Blanche | 84,99 € | ❌ Non disponible à l'achat | [voir](https://store.playstation.com/fr-fr/product/PSD001-PSDE02019_19-DUALSENSEG2TH2YE) |
 | PlayStation Store | ⚫ Noire | 84,99 € | ❌ Non disponible à l'achat | [voir](https://store.playstation.com/fr-fr/product/PSD001-PSDE02019_19-DUALSENSEGEYIO4E) |
@@ -35,7 +38,7 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 
 | Source | Statut | Offres | Détail |
 |---|---|---:|---|
-| PlayStation (officiel) (blanche) | ✅ | 1 |  |
+| PlayStation (officiel) (blanche) | ✅ | 1 | file d'attente active |
 | PlayStation (officiel) (noire) | ✅ | 1 |  |
 | PlayStation Store (blanche) | ✅ | 1 |  |
 | PlayStation Store (noire) | ✅ | 1 |  |
@@ -43,7 +46,7 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | idealo (noire) | ✅ | 1 | 3 offre(s), 1 chez des enseignes fiables · écartées (marchand non vérifié) : galaxus.fr, kaufland.fr |
 | TopAchat (blanche) | ✅ | 1 |  |
 | E.Leclerc (blanche) | ✅ | 2 |  |
-| Micromania (recherche) | ✅ | 0 | pas référencée pour l'instant |
+| Micromania (recherche) | 🧱 bloqué | 0 | bloqué par Imperva |
 | E.Leclerc (recherche) | ✅ | 2 | 1 fiche(s) trouvée(s) |
 | Boulanger (recherche) | ⚠️ erreur | 0 | HTTP 400 |
 | Auchan (recherche) | ✅ | 1 | 1 fiche(s) trouvée(s) |
@@ -54,7 +57,7 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 
 | Jour | ⚪ Blanche | ⚫ Noire |
 |---|---:|---:|
-| 17/12 | 224,00 € | 279,73 € |
+| 17/12 | 84,99 € | 279,73 € |
 | 16/12 | 224,00 € | 279,73 € |
 | 15/12 | 284,94 € | 279,73 € |
 | 14/12 | 284,89 € | 279,73 € |
@@ -69,4 +72,4 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | 05/12 | 263,49 € | 269,49 € |
 | 04/12 | 228,99 € | 269,49 € |
 
-_Vérification faite en 10 s. Réglages : `config.toml`._
+_Vérification faite en 11 s. Réglages : `config.toml`._
