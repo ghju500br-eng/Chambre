@@ -1,6 +1,6 @@
 # 🎮 Traqueur — manette DualSense édition limitée GTA VI
 
-> Dernière vérification : **mercredi 16/12 à 23h37** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
+> Dernière vérification : **jeudi 17/12 à 03h48** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
 > Objectif : **moins de 100,00 € port compris**, uniquement chez des vendeurs fiables.  
 > Prix officiel Sony : 84,99 €.
 
@@ -54,6 +54,7 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 
 | Jour | ⚪ Blanche | ⚫ Noire |
 |---|---:|---:|
+| 17/12 | 224,00 € | 279,73 € |
 | 16/12 | 224,00 € | 279,73 € |
 | 15/12 | 284,94 € | 279,73 € |
 | 14/12 | 284,89 € | 279,73 € |
@@ -67,6 +68,5 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | 06/12 | 263,49 € | 279,49 € |
 | 05/12 | 263,49 € | 269,49 € |
 | 04/12 | 228,99 € | 269,49 € |
-| 03/12 | 228,99 € | — |
 
 _Vérification faite en 10 s. Réglages : `config.toml`._

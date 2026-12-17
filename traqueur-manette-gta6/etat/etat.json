@@ -7,14 +7,14 @@
   "2026-12-13": 1
  },
  "dernier_bilan_quotidien": "2026-12-16",
- "derniere_verif": "2026-12-16T23:37:12.687758+01:00",
+ "derniere_verif": "2026-12-17T03:48:31.706802+01:00",
  "issue_bilans": 1,
- "nb_verifs": 147,
+ "nb_verifs": 148,
  "premier_lancement": "2026-11-20T06:39:09.303073+01:00",
  "signalees": {},
  "sources": {
   "Auchan (recherche)": {
-   "dernier_ok": "2026-12-16T23:37:12.687758+01:00",
+   "dernier_ok": "2026-12-17T03:48:31.706802+01:00",
    "statut": "ok"
   },
   "Boulanger (recherche)": {
@@ -22,51 +22,51 @@
    "statut": "erreur"
   },
   "Dealabs": {
-   "dernier_ok": "2026-12-16T23:37:12.687758+01:00",
+   "dernier_ok": "2026-12-17T03:48:31.706802+01:00",
    "statut": "ok"
   },
   "E.Leclerc (blanche)": {
-   "dernier_ok": "2026-12-16T23:37:12.687758+01:00",
+   "dernier_ok": "2026-12-17T03:48:31.706802+01:00",
    "statut": "ok"
   },
   "E.Leclerc (recherche)": {
-   "dernier_ok": "2026-12-16T23:37:12.687758+01:00",
+   "dernier_ok": "2026-12-17T03:48:31.706802+01:00",
    "statut": "ok"
   },
   "LDLC (recherche)": {
-   "dernier_ok": "2026-12-16T23:37:12.687758+01:00",
+   "dernier_ok": "2026-12-17T03:48:31.706802+01:00",
    "statut": "ok"
   },
   "Micromania (recherche)": {
-   "dernier_ok": "2026-12-16T23:37:12.687758+01:00",
+   "dernier_ok": "2026-12-17T03:48:31.706802+01:00",
    "statut": "ok"
   },
   "PlayStation (officiel) (blanche)": {
-   "dernier_ok": "2026-12-16T23:37:12.687758+01:00",
+   "dernier_ok": "2026-12-17T03:48:31.706802+01:00",
    "statut": "ok"
   },
   "PlayStation (officiel) (noire)": {
-   "dernier_ok": "2026-12-16T23:37:12.687758+01:00",
+   "dernier_ok": "2026-12-17T03:48:31.706802+01:00",
    "statut": "ok"
   },
   "PlayStation Store (blanche)": {
-   "dernier_ok": "2026-12-16T23:37:12.687758+01:00",
+   "dernier_ok": "2026-12-17T03:48:31.706802+01:00",
    "statut": "ok"
   },
   "PlayStation Store (noire)": {
-   "dernier_ok": "2026-12-16T23:37:12.687758+01:00",
+   "dernier_ok": "2026-12-17T03:48:31.706802+01:00",
    "statut": "ok"
   },
   "TopAchat (blanche)": {
-   "dernier_ok": "2026-12-16T23:37:12.687758+01:00",
+   "dernier_ok": "2026-12-17T03:48:31.706802+01:00",
    "statut": "ok"
   },
   "idealo (blanche)": {
-   "dernier_ok": "2026-12-16T23:37:12.687758+01:00",
+   "dernier_ok": "2026-12-17T03:48:31.706802+01:00",
    "statut": "ok"
   },
   "idealo (noire)": {
-   "dernier_ok": "2026-12-16T23:37:12.687758+01:00",
+   "dernier_ok": "2026-12-17T03:48:31.706802+01:00",
    "statut": "ok"
   }
  }
