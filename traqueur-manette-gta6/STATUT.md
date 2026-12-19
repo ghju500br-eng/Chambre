@@ -1,6 +1,6 @@
 # 🎮 Traqueur — manette DualSense édition limitée GTA VI
 
-> Dernière vérification : **samedi 19/12 à 12h00** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
+> Dernière vérification : **samedi 19/12 à 16h52** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
 > Objectif : **moins de 100,00 € port compris**, uniquement chez des vendeurs fiables.  
 > Prix officiel Sony : 84,99 €.
 
@@ -38,7 +38,7 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | PlayStation Store (blanche) | ✅ | 1 |  |
 | PlayStation Store (noire) | ✅ | 1 |  |
 | idealo (blanche) | ✅ | 4 | 5 offre(s), 4 chez des enseignes fiables · écartées (marchand non vérifié) : kaufland.fr |
-| idealo (noire) | ✅ | 1 | 2 offre(s), 1 chez des enseignes fiables · écartées (marchand non vérifié) : kaufland.fr |
+| idealo (noire) | ✅ | 1 | 3 offre(s), 1 chez des enseignes fiables · écartées (marchand non vérifié) : galaxus.fr, kaufland.fr |
 | TopAchat (blanche) | ✅ | 1 |  |
 | E.Leclerc (blanche) | ✅ | 2 |  |
 | Micromania (recherche) | ✅ | 0 | pas référencée pour l'instant |
@@ -67,4 +67,4 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | 07/12 | 84,99 € | 279,49 € |
 | 06/12 | 263,49 € | 279,49 € |
 
-_Vérification faite en 16 s. Réglages : `config.toml`._
+_Vérification faite en 9 s. Réglages : `config.toml`._
