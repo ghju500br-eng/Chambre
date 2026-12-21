@@ -1,17 +1,20 @@
 # 🎮 Traqueur — manette DualSense édition limitée GTA VI
 
-> Dernière vérification : **dimanche 20/12 à 23h19** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
+> Dernière vérification : **lundi 21/12 à 02h33** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
 > Objectif : **moins de 100,00 € port compris**, uniquement chez des vendeurs fiables.  
 > Prix officiel Sony : 84,99 €.
 
 ## 🚨 Offres sous 100,00 € disponibles maintenant
 
-_Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
+| Total | Édition | Site | Vendeur | Stock | Lien |
+|---:|---|---|---|---|---|
+| **84,99 €** | ⚪ Blanche | PlayStation (officiel) | Sony | File d'attente active (vente en cours !) · port offert | [voir](https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-white-limited-edition/) |
 
 ## 🏆 Meilleurs compromis disponibles (tous prix, vendeurs vérifiés)
 
 | Total | Édition | Site | Vendeur | Stock | Lien |
 |---:|---|---|---|---|---|
+| **84,99 €** | ⚪ Blanche | PlayStation (officiel) | Sony | File d'attente active (vente en cours !) · port offert | [voir](https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-white-limited-edition/) |
 | **278,70 €** | ⚪ Blanche | idealo → Fnac.com (Marketplace) | Fnac.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **278,80 €** | ⚪ Blanche | idealo → Darty.com (Marketplace) | Darty.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **279,23 €** | ⚫ Noire | idealo → Darty.com (Marketplace) | Darty.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214080032/sony-dualsense-wireless-controller-grand-theft-auto-vi-black-limited-edition.html) |
@@ -23,7 +26,7 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 
 | Site | Édition | Prix | Stock | Lien |
 |---|---|---:|---|---|
-| PlayStation (officiel) | ⚪ Blanche | 84,99 € | ❌ Non disponible à l'achat | [voir](https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-white-limited-edition/) |
+| PlayStation (officiel) | ⚪ Blanche | 84,99 € | ✅ File d'attente active (vente en cours !) | [voir](https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-white-limited-edition/) |
 | PlayStation (officiel) | ⚫ Noire | 84,99 € | ❌ Non disponible à l'achat | [voir](https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-black-limited-edition/) |
 | PlayStation Store | ⚪ Blanche | 84,99 € | ❌ Non disponible à l'achat | [voir](https://store.playstation.com/fr-fr/product/PSD001-PSDE02019_19-DUALSENSEG2TH2YE) |
 | PlayStation Store | ⚫ Noire | 84,99 € | ❌ Non disponible à l'achat | [voir](https://store.playstation.com/fr-fr/product/PSD001-PSDE02019_19-DUALSENSEGEYIO4E) |
@@ -33,7 +36,7 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 
 | Source | Statut | Offres | Détail |
 |---|---|---:|---|
-| PlayStation (officiel) (blanche) | ✅ | 1 |  |
+| PlayStation (officiel) (blanche) | ✅ | 1 | file d'attente active |
 | PlayStation (officiel) (noire) | ✅ | 1 |  |
 | PlayStation Store (blanche) | ✅ | 1 |  |
 | PlayStation Store (noire) | ✅ | 1 |  |
@@ -52,6 +55,7 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 
 | Jour | ⚪ Blanche | ⚫ Noire |
 |---|---:|---:|
+| 21/12 | 84,99 € | 279,23 € |
 | 20/12 | 278,70 € | 279,23 € |
 | 19/12 | 84,99 € | 279,23 € |
 | 18/12 | 84,99 € | 279,23 € |
@@ -65,6 +69,5 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | 10/12 | 84,99 € | 279,73 € |
 | 09/12 | 273,84 € | 279,72 € |
 | 08/12 | 269,49 € | 279,49 € |
-| 07/12 | 84,99 € | 279,49 € |
 
-_Vérification faite en 10 s. Réglages : `config.toml`._
+_Vérification faite en 12 s. Réglages : `config.toml`._
