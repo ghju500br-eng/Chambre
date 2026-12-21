@@ -11,9 +11,9 @@
   "2026-12-21": 1
  },
  "dernier_bilan_quotidien": "2026-12-20",
- "derniere_verif": "2026-12-21T08:54:13.050461+01:00",
+ "derniere_verif": "2026-12-21T18:52:46.599921+01:00",
  "issue_bilans": 1,
- "nb_verifs": 169,
+ "nb_verifs": 170,
  "premier_lancement": "2026-11-20T06:39:09.303073+01:00",
  "signalees": {
   "PlayStation (officiel)|blanche|Sony|https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-white-limited-edition": {
@@ -32,58 +32,58 @@
  "sources": {
   "Auchan (recherche)": {
    "dernier_ok": "2026-12-21T08:54:13.050461+01:00",
-   "statut": "ok"
+   "statut": "bloque"
   },
   "Boulanger (recherche)": {
    "dernier_ok": "2026-12-09T01:58:15.847526+01:00",
    "statut": "erreur"
   },
   "Dealabs": {
-   "dernier_ok": "2026-12-21T08:54:13.050461+01:00",
+   "dernier_ok": "2026-12-21T18:52:46.599921+01:00",
    "statut": "ok"
   },
   "E.Leclerc (blanche)": {
    "dernier_ok": "2026-12-21T08:54:13.050461+01:00",
-   "statut": "ok"
+   "statut": "bloque"
   },
   "E.Leclerc (recherche)": {
    "dernier_ok": "2026-12-21T08:54:13.050461+01:00",
-   "statut": "ok"
+   "statut": "bloque"
   },
   "LDLC (recherche)": {
    "dernier_ok": "2026-12-21T08:54:13.050461+01:00",
-   "statut": "ok"
+   "statut": "erreur"
   },
   "Micromania (recherche)": {
    "dernier_ok": "2026-12-21T08:54:13.050461+01:00",
-   "statut": "ok"
+   "statut": "bloque"
   },
   "PlayStation (officiel) (blanche)": {
-   "dernier_ok": "2026-12-21T08:54:13.050461+01:00",
+   "dernier_ok": "2026-12-21T18:52:46.599921+01:00",
    "statut": "ok"
   },
   "PlayStation (officiel) (noire)": {
-   "dernier_ok": "2026-12-21T08:54:13.050461+01:00",
+   "dernier_ok": "2026-12-21T18:52:46.599921+01:00",
    "statut": "ok"
   },
   "PlayStation Store (blanche)": {
-   "dernier_ok": "2026-12-21T08:54:13.050461+01:00",
+   "dernier_ok": "2026-12-21T18:52:46.599921+01:00",
    "statut": "ok"
   },
   "PlayStation Store (noire)": {
-   "dernier_ok": "2026-12-21T08:54:13.050461+01:00",
+   "dernier_ok": "2026-12-21T18:52:46.599921+01:00",
    "statut": "ok"
   },
   "TopAchat (blanche)": {
    "dernier_ok": "2026-12-21T08:54:13.050461+01:00",
-   "statut": "ok"
+   "statut": "erreur"
   },
   "idealo (blanche)": {
-   "dernier_ok": "2026-12-21T08:54:13.050461+01:00",
+   "dernier_ok": "2026-12-21T18:52:46.599921+01:00",
    "statut": "ok"
   },
   "idealo (noire)": {
-   "dernier_ok": "2026-12-21T08:54:13.050461+01:00",
+   "dernier_ok": "2026-12-21T18:52:46.599921+01:00",
    "statut": "ok"
   }
  }
