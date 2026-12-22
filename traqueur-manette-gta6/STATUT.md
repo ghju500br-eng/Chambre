@@ -1,6 +1,6 @@
 # 🎮 Traqueur — manette DualSense édition limitée GTA VI
 
-> Dernière vérification : **mardi 22/12 à 01h28** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
+> Dernière vérification : **mardi 22/12 à 08h02** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
 > Objectif : **moins de 100,00 € port compris**, uniquement chez des vendeurs fiables.  
 > Prix officiel Sony : 84,99 €.
 
@@ -15,6 +15,8 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | **277,94 €** | ⚪ Blanche | idealo → Fnac.com (Marketplace) | Fnac.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **277,94 €** | ⚪ Blanche | idealo → Darty.com (Marketplace) | Darty.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **314,97 €** | ⚪ Blanche | idealo → Carrefour.fr (Marketplace) | Carrefour.fr (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
+| **325,00 €** | ⚪ Blanche | E.Leclerc | PIX.L DISTRIBUTION | En stock · port inconnu | [voir](https://www.e.leclerc/fp/manette-sans-fil-dualsense-edition-limitee-grand-theft-auto-vi-white-ps5-0711719072836) |
+| **349,99 €** | ❔ Édition à confirmer | Auchan | MASS DISTRIB | En stock · port inconnu | [voir](https://www.auchan.fr/sony-manette-sans-fil-dualsense-edition-limitee-grand-theft-auto-vi/pr-C1894272) |
 
 ## 🏬 Sony et enseignes (même en rupture)
 
@@ -24,6 +26,7 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | PlayStation (officiel) | ⚫ Noire | 84,99 € | ❌ Non disponible à l'achat | [voir](https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-black-limited-edition/) |
 | PlayStation Store | ⚪ Blanche | 84,99 € | ❌ Non disponible à l'achat | [voir](https://store.playstation.com/fr-fr/product/PSD001-PSDE02019_19-DUALSENSEG2TH2YE) |
 | PlayStation Store | ⚫ Noire | 84,99 € | ❌ Non disponible à l'achat | [voir](https://store.playstation.com/fr-fr/product/PSD001-PSDE02019_19-DUALSENSEGEYIO4E) |
+| TopAchat | ⚪ Blanche | 99,99 € | ❌ Rupture de stock | [voir](https://www.topachat.com/pages/detail2_cat_est_gaming_puis_rubrique_est_wg_pcgam_puis_ref_est_in20032780.html) |
 
 ## 📡 État des sources
 
@@ -35,13 +38,13 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | PlayStation Store (noire) | ✅ | 1 |  |
 | idealo (blanche) | ✅ | 3 | 4 offre(s), 3 chez des enseignes fiables · écartées (marchand non vérifié) : kaufland.fr |
 | idealo (noire) | ✅ | 0 | 2 offre(s), 0 chez des enseignes fiables · écartées (marchand non vérifié) : galaxus.fr, kaufland.fr |
-| TopAchat (blanche) | ⚠️ erreur | 0 | erreur réseau : Timeout |
-| E.Leclerc (blanche) | 🧱 bloqué | 0 | bloqué (HTTP 403) |
-| Micromania (recherche) | 🧱 bloqué | 0 | bloqué par Imperva |
-| E.Leclerc (recherche) | 🧱 bloqué | 0 | bloqué (HTTP 403) |
+| TopAchat (blanche) | ✅ | 1 |  |
+| E.Leclerc (blanche) | ✅ | 2 |  |
+| Micromania (recherche) | ✅ | 0 | pas référencée pour l'instant |
+| E.Leclerc (recherche) | ✅ | 2 | 1 fiche(s) trouvée(s) |
 | Boulanger (recherche) | ⚠️ erreur | 0 | HTTP 400 |
-| Auchan (recherche) | 🧱 bloqué | 0 | bloqué (HTTP 403) |
-| LDLC (recherche) | ⚠️ erreur | 0 | erreur réseau : Timeout |
+| Auchan (recherche) | ✅ | 1 | 1 fiche(s) trouvée(s) |
+| LDLC (recherche) | ✅ | 0 | pas référencée pour l'instant |
 | Dealabs | ✅ | 0 |  |
 
 ## 📈 Historique — meilleur prix dispo (vendeurs fiables)
@@ -63,4 +66,4 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | 10/12 | 84,99 € | 279,73 € |
 | 09/12 | 273,84 € | 279,72 € |
 
-_Vérification faite en 112 s. Réglages : `config.toml`._
+_Vérification faite en 11 s. Réglages : `config.toml`._
