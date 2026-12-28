@@ -15,42 +15,40 @@
   "2026-12-25": 1,
   "2026-12-26": 4,
   "2026-12-27": 2,
-  "2026-12-28": 1
+  "2026-12-28": 3
  },
  "dernier_bilan_quotidien": "2026-12-27",
- "derniere_verif": "2026-12-28T00:47:31.054329+01:00",
+ "derniere_verif": "2026-12-28T07:14:40.597870+01:00",
  "issue_bilans": 1,
- "nb_verifs": 196,
+ "nb_verifs": 197,
  "premier_lancement": "2026-11-20T06:39:09.303073+01:00",
  "signalees": {
   "PlayStation (officiel)|blanche|Sony|https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-white-limited-edition": {
-   "absent_depuis": "2026-12-28T01:52:17.784169+01:00",
-   "issue": null,
-   "notifie_le": "2026-12-28T00:47:31.054329+01:00",
+   "issue": 25,
+   "notifie_le": "2026-12-28T07:14:40.597870+01:00",
    "site": "PlayStation (officiel)",
    "source": "PlayStation (officiel) (blanche)",
    "titre": "Manette DualSense GTA VI Blanche (officielle)",
    "total": 84.99,
    "type": "alerte",
    "url": "https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-white-limited-edition/",
-   "vu_le": "2026-12-28T00:47:31.054329+01:00"
+   "vu_le": "2026-12-28T07:14:40.597870+01:00"
   },
   "PlayStation (officiel)|noire|Sony|https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-black-limited-edition": {
-   "absent_depuis": "2026-12-26T23:25:27.619026+01:00",
-   "issue": null,
-   "notifie_le": "2026-12-26T20:21:14.994469+01:00",
+   "issue": 26,
+   "notifie_le": "2026-12-28T07:14:40.597870+01:00",
    "site": "PlayStation (officiel)",
    "source": "PlayStation (officiel) (noire)",
    "titre": "Manette DualSense GTA VI Noire (officielle)",
    "total": 84.99,
    "type": "alerte",
    "url": "https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-black-limited-edition/",
-   "vu_le": "2026-12-26T20:21:14.994469+01:00"
+   "vu_le": "2026-12-28T07:14:40.597870+01:00"
   }
  },
  "sources": {
   "Auchan (recherche)": {
-   "dernier_ok": "2026-12-28T00:47:31.054329+01:00",
+   "dernier_ok": "2026-12-28T07:14:40.597870+01:00",
    "statut": "ok"
   },
   "Boulanger (recherche)": {
@@ -58,51 +56,51 @@
    "statut": "erreur"
   },
   "Dealabs": {
-   "dernier_ok": "2026-12-28T00:47:31.054329+01:00",
+   "dernier_ok": "2026-12-28T07:14:40.597870+01:00",
    "statut": "ok"
   },
   "E.Leclerc (blanche)": {
-   "dernier_ok": "2026-12-28T00:47:31.054329+01:00",
+   "dernier_ok": "2026-12-28T07:14:40.597870+01:00",
    "statut": "ok"
   },
   "E.Leclerc (recherche)": {
-   "dernier_ok": "2026-12-28T00:47:31.054329+01:00",
+   "dernier_ok": "2026-12-28T07:14:40.597870+01:00",
    "statut": "ok"
   },
   "LDLC (recherche)": {
-   "dernier_ok": "2026-12-28T00:47:31.054329+01:00",
+   "dernier_ok": "2026-12-28T07:14:40.597870+01:00",
    "statut": "ok"
   },
   "Micromania (recherche)": {
-   "dernier_ok": "2026-12-28T00:47:31.054329+01:00",
+   "dernier_ok": "2026-12-28T07:14:40.597870+01:00",
    "statut": "ok"
   },
   "PlayStation (officiel) (blanche)": {
-   "dernier_ok": "2026-12-28T00:47:31.054329+01:00",
+   "dernier_ok": "2026-12-28T07:14:40.597870+01:00",
    "statut": "ok"
   },
   "PlayStation (officiel) (noire)": {
-   "dernier_ok": "2026-12-28T00:47:31.054329+01:00",
+   "dernier_ok": "2026-12-28T07:14:40.597870+01:00",
    "statut": "ok"
   },
   "PlayStation Store (blanche)": {
-   "dernier_ok": "2026-12-28T00:47:31.054329+01:00",
+   "dernier_ok": "2026-12-28T07:14:40.597870+01:00",
    "statut": "ok"
   },
   "PlayStation Store (noire)": {
-   "dernier_ok": "2026-12-28T00:47:31.054329+01:00",
+   "dernier_ok": "2026-12-28T07:14:40.597870+01:00",
    "statut": "ok"
   },
   "TopAchat (blanche)": {
-   "dernier_ok": "2026-12-28T00:47:31.054329+01:00",
+   "dernier_ok": "2026-12-28T07:14:40.597870+01:00",
    "statut": "ok"
   },
   "idealo (blanche)": {
-   "dernier_ok": "2026-12-28T00:47:31.054329+01:00",
+   "dernier_ok": "2026-12-28T07:14:40.597870+01:00",
    "statut": "ok"
   },
   "idealo (noire)": {
-   "dernier_ok": "2026-12-28T00:47:31.054329+01:00",
+   "dernier_ok": "2026-12-28T07:14:40.597870+01:00",
    "statut": "ok"
   }
  }
