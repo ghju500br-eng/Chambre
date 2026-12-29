@@ -1,6 +1,6 @@
 # 🎮 Traqueur — manette DualSense édition limitée GTA VI
 
-> Dernière vérification : **lundi 28/12 à 17h38** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
+> Dernière vérification : **mardi 29/12 à 01h48** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
 > Objectif : **moins de 100,00 € port compris**, uniquement chez des vendeurs fiables.  
 > Prix officiel Sony : 84,99 €.
 
@@ -25,6 +25,7 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | PlayStation (officiel) | ⚫ Noire | 84,99 € | ❌ Non disponible à l'achat | [voir](https://www.playstation.com/fr-fr/accessories/dualsense-wireless-controller/buy-now/product/grand-theft-auto-vi-black-limited-edition/) |
 | PlayStation Store | ⚪ Blanche | 84,99 € | ❌ Non disponible à l'achat | [voir](https://store.playstation.com/fr-fr/product/PSD001-PSDE02019_19-DUALSENSEG2TH2YE) |
 | PlayStation Store | ⚫ Noire | 84,99 € | ❌ Non disponible à l'achat | [voir](https://store.playstation.com/fr-fr/product/PSD001-PSDE02019_19-DUALSENSEGEYIO4E) |
+| TopAchat | ⚪ Blanche | 99,99 € | ❌ Rupture de stock | [voir](https://www.topachat.com/pages/detail2_cat_est_gaming_puis_rubrique_est_wg_pcgam_puis_ref_est_in20032780.html) |
 
 ## 📡 État des sources
 
@@ -36,19 +37,20 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | PlayStation Store (noire) | ✅ | 1 |  |
 | idealo (blanche) | ✅ | 2 | 3 offre(s), 2 chez des enseignes fiables · écartées (marchand non vérifié) : kaufland.fr |
 | idealo (noire) | ✅ | 0 | 2 offre(s), 0 chez des enseignes fiables · écartées (marchand non vérifié) : galaxus.fr, kaufland.fr |
-| TopAchat (blanche) | ⚠️ erreur | 0 | erreur réseau : Timeout |
+| TopAchat (blanche) | ✅ | 1 |  |
 | E.Leclerc (blanche) | ✅ | 2 |  |
 | Micromania (recherche) | ✅ | 0 | pas référencée pour l'instant |
 | E.Leclerc (recherche) | ✅ | 2 | 1 fiche(s) trouvée(s) |
 | Boulanger (recherche) | ⚠️ erreur | 0 | HTTP 400 |
 | Auchan (recherche) | ✅ | 1 | 1 fiche(s) trouvée(s) |
-| LDLC (recherche) | ⚠️ erreur | 0 | erreur réseau : Timeout |
+| LDLC (recherche) | ✅ | 0 | pas référencée pour l'instant |
 | Dealabs | ✅ | 0 |  |
 
 ## 📈 Historique — meilleur prix dispo (vendeurs fiables)
 
 | Jour | ⚪ Blanche | ⚫ Noire |
 |---|---:|---:|
+| 29/12 | 279,00 € | — |
 | 28/12 | 84,99 € | 84,99 € |
 | 27/12 | 84,99 € | — |
 | 26/12 | 84,99 € | 84,99 € |
@@ -62,6 +64,5 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | 18/12 | 84,99 € | 279,23 € |
 | 17/12 | 84,99 € | 279,23 € |
 | 16/12 | 224,00 € | 279,73 € |
-| 15/12 | 284,94 € | 279,73 € |
 
-_Vérification faite en 115 s. Réglages : `config.toml`._
+_Vérification faite en 12 s. Réglages : `config.toml`._
