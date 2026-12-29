@@ -1,6 +1,6 @@
 # 🎮 Traqueur — manette DualSense édition limitée GTA VI
 
-> Dernière vérification : **mardi 29/12 à 01h48** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
+> Dernière vérification : **mardi 29/12 à 09h17** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
 > Objectif : **moins de 100,00 € port compris**, uniquement chez des vendeurs fiables.  
 > Prix officiel Sony : 84,99 €.
 
@@ -12,10 +12,10 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 
 | Total | Édition | Site | Vendeur | Stock | Lien |
 |---:|---|---|---|---|---|
+| **215,87 €** | ⚪ Blanche | E.Leclerc | DIGITAL BAY | En stock · port inconnu | [voir](https://www.e.leclerc/fp/manette-sans-fil-dualsense-edition-limitee-grand-theft-auto-vi-white-ps5-0711719072836) |
+| **223,20 €** | ❔ Édition à confirmer | Auchan | Digital Bay | En stock · port inconnu | [voir](https://www.auchan.fr/sony-manette-sans-fil-dualsense-edition-limitee-grand-theft-auto-vi/pr-C1894272) |
 | **279,00 €** | ⚪ Blanche | idealo → Fnac.com (Marketplace) | Fnac.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **286,98 €** | ⚪ Blanche | idealo → Carrefour.fr (Marketplace) | Carrefour.fr (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
-| **325,00 €** | ⚪ Blanche | E.Leclerc | PIX.L DISTRIBUTION | En stock · port inconnu | [voir](https://www.e.leclerc/fp/manette-sans-fil-dualsense-edition-limitee-grand-theft-auto-vi-white-ps5-0711719072836) |
-| **349,99 €** | ❔ Édition à confirmer | Auchan | MASS DISTRIB | En stock · port inconnu | [voir](https://www.auchan.fr/sony-manette-sans-fil-dualsense-edition-limitee-grand-theft-auto-vi/pr-C1894272) |
 
 ## 🏬 Sony et enseignes (même en rupture)
 
@@ -50,7 +50,7 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 
 | Jour | ⚪ Blanche | ⚫ Noire |
 |---|---:|---:|
-| 29/12 | 279,00 € | — |
+| 29/12 | 215,87 € | — |
 | 28/12 | 84,99 € | 84,99 € |
 | 27/12 | 84,99 € | — |
 | 26/12 | 84,99 € | 84,99 € |
@@ -65,4 +65,4 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | 17/12 | 84,99 € | 279,23 € |
 | 16/12 | 224,00 € | 279,73 € |
 
-_Vérification faite en 12 s. Réglages : `config.toml`._
+_Vérification faite en 10 s. Réglages : `config.toml`._
