@@ -1,6 +1,6 @@
 # 🎮 Traqueur — manette DualSense édition limitée GTA VI
 
-> Dernière vérification : **vendredi 01/01 à 18h19** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
+> Dernière vérification : **vendredi 01/01 à 23h53** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
 > Objectif : **moins de 100,00 € port compris**, uniquement chez des vendeurs fiables.  
 > Prix officiel Sony : 84,99 €.
 
@@ -17,8 +17,9 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | **216,82 €** | ⚪ Blanche | idealo → Darty.com (Marketplace) | Darty.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **223,20 €** | ❔ Édition à confirmer | Auchan | Digital Bay | En stock · port inconnu | [voir](https://www.auchan.fr/sony-manette-sans-fil-dualsense-edition-limitee-grand-theft-auto-vi/pr-C1894272) |
 | **265,30 €** | ⚫ Noire | idealo → Cdiscount.com (Marketplace) | Cdiscount.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214080032/sony-dualsense-wireless-controller-grand-theft-auto-vi-black-limited-edition.html) |
-| **295,89 €** | ⚪ Blanche | idealo → Cdiscount.com (Marketplace) | Cdiscount.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
+| **299,00 €** | ⚪ Blanche | idealo → Cdiscount.com (Marketplace) | Cdiscount.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **300,18 €** | ⚫ Noire | idealo → Darty.com (Marketplace) | Darty.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214080032/sony-dualsense-wireless-controller-grand-theft-auto-vi-black-limited-edition.html) |
+| **325,00 €** | ⚪ Blanche | E.Leclerc | PIX.L DISTRIBUTION | En stock · port inconnu | [voir](https://www.e.leclerc/fp/manette-sans-fil-dualsense-edition-limitee-grand-theft-auto-vi-white-ps5-0711719072836) |
 
 ## 🏬 Sony et enseignes (même en rupture)
 
@@ -41,9 +42,9 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | idealo (blanche) | ✅ | 4 | 4 offre(s), 4 chez des enseignes fiables |
 | idealo (noire) | ✅ | 2 | 5 offre(s), 2 chez des enseignes fiables · écartées (marchand non vérifié) : galaxus.fr, kaufland.fr |
 | TopAchat (blanche) | ✅ | 1 |  |
-| E.Leclerc (blanche) | 🧱 bloqué | 0 | bloqué (HTTP 403) |
+| E.Leclerc (blanche) | ✅ | 2 |  |
 | Micromania (recherche) | ✅ | 0 | pas référencée pour l'instant |
-| E.Leclerc (recherche) | 🧱 bloqué | 0 | bloqué (HTTP 403) |
+| E.Leclerc (recherche) | ✅ | 2 | 1 fiche(s) trouvée(s) |
 | Boulanger (recherche) | ⚠️ erreur | 0 | HTTP 400 |
 | Auchan (recherche) | ✅ | 1 | 1 fiche(s) trouvée(s) |
 | LDLC (recherche) | ✅ | 0 | pas référencée pour l'instant |
@@ -68,4 +69,4 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | 20/12 | 278,70 € | 279,23 € |
 | 19/12 | 84,99 € | 279,23 € |
 
-_Vérification faite en 10 s. Réglages : `config.toml`._
+_Vérification faite en 11 s. Réglages : `config.toml`._
