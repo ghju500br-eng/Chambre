@@ -1,6 +1,6 @@
 # 🎮 Traqueur — manette DualSense édition limitée GTA VI
 
-> Dernière vérification : **jeudi 31/12 à 20h49** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
+> Dernière vérification : **vendredi 01/01 à 02h22** (heure de Paris) · prochaine dans ~30 min — Sony est vérifié toutes les 5 min (si GitHub suit)  
 > Objectif : **moins de 100,00 € port compris**, uniquement chez des vendeurs fiables.  
 > Prix officiel Sony : 84,99 €.
 
@@ -15,11 +15,11 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | **194,98 €** | ⚪ Blanche | idealo → amazon-marketplace.fr | amazon-marketplace.fr | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **207,90 €** | ⚪ Blanche | idealo → Carrefour.fr (Marketplace) | Carrefour.fr (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **215,87 €** | ⚪ Blanche | E.Leclerc | DIGITAL BAY | En stock · port inconnu | [voir](https://www.e.leclerc/fp/manette-sans-fil-dualsense-edition-limitee-grand-theft-auto-vi-white-ps5-0711719072836) |
+| **216,82 €** | ⚪ Blanche | idealo → Fnac.com (Marketplace) | Fnac.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **216,82 €** | ⚪ Blanche | idealo → Darty.com (Marketplace) | Darty.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
 | **223,20 €** | ❔ Édition à confirmer | Auchan | Digital Bay | En stock · port inconnu | [voir](https://www.auchan.fr/sony-manette-sans-fil-dualsense-edition-limitee-grand-theft-auto-vi/pr-C1894272) |
 | **265,40 €** | ⚫ Noire | idealo → Cdiscount.com (Marketplace) | Cdiscount.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214080032/sony-dualsense-wireless-controller-grand-theft-auto-vi-black-limited-edition.html) |
-| **277,74 €** | ⚪ Blanche | idealo → Fnac.com (Marketplace) | Fnac.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214031142/sony-dualsense-wireless-controller-grand-theft-auto-vi-white-limited-edition.html) |
-| **277,94 €** | ⚫ Noire | idealo → Darty.com (Marketplace) | Darty.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214080032/sony-dualsense-wireless-controller-grand-theft-auto-vi-black-limited-edition.html) |
+| **300,18 €** | ⚫ Noire | idealo → Darty.com (Marketplace) | Darty.com (Marketplace) | En vente (selon idealo) · port inconnu | [voir](https://www.idealo.fr/prix/214080032/sony-dualsense-wireless-controller-grand-theft-auto-vi-black-limited-edition.html) |
 
 ## 🏬 Sony et enseignes (même en rupture)
 
@@ -54,6 +54,7 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 
 | Jour | ⚪ Blanche | ⚫ Noire |
 |---|---:|---:|
+| 01/01 | 194,98 € | 265,40 € |
 | 31/12 | 194,98 € | 265,40 € |
 | 30/12 | 216,82 € | 277,94 € |
 | 29/12 | 215,87 € | 277,94 € |
@@ -67,6 +68,5 @@ _Aucune pour l'instant. Tu seras prévenu dès qu'il y en a une._
 | 21/12 | 84,99 € | 277,94 € |
 | 20/12 | 278,70 € | 279,23 € |
 | 19/12 | 84,99 € | 279,23 € |
-| 18/12 | 84,99 € | 279,23 € |
 
-_Vérification faite en 10 s. Réglages : `config.toml`._
+_Vérification faite en 12 s. Réglages : `config.toml`._
